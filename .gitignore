@@ -1,0 +1,19 @@
+# Product materials only; app code belongs in the private source repository.
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.app/
+*.pkg
+*.dmg
+*.zip
+.build/
+Sources/
+Tests/
+AudioUnit/
+VirtualMic/
+rust-dsp/
+scripts/
