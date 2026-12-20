@@ -1,8 +1,8 @@
 # Capsule Beta: calls & routing
 
-Capsule Beta uses **Capsule Mic** to send processed microphone audio to calls and games. Local processing, recording, playback and instrument practice do not require the driver.
+Capsule Beta uses **Capsule Mic** to send processed microphone audio to calls and games. Local processing, recording, and playback do not require the driver.
 
-> For **v2.4.0-beta.2**, displayed as **2.4.0 beta 2** (build **14**). Clean-Mac installation and real call-app tests remain unverified; see [release verification status](RELEASES.md#checks-and-limitations).
+> For **v2.5.0-beta.1**, displayed as **2.5.0 beta 1** (build **15**). Clean-Mac installation and real call-app tests remain unverified; see [release verification status](RELEASES.md#checks-and-limitations).
 
 Quit other Capsule editions before using Beta. Presets and recordings use [shared local folders](USER_GUIDE.md#other-editions-and-shared-folders); Capsule Mic is also shared system-wide.
 
@@ -28,7 +28,7 @@ The installer places the system-wide audio plug-in at:
 /Library/Audio/Plug-Ins/HAL/CapsuleMic.driver
 ```
 
-Installing or reinstalling it can replace an earlier Capsule Mic version used by Capsule Pro or another app. If you rely on that setup, leave it unchanged while testing Beta. **Other installed audio drivers are not removed or altered.**
+Installing or reinstalling it can replace an earlier Capsule Mic version used by Capsule Studio or another app. If you rely on that setup, leave it unchanged while testing Beta. **Other installed audio drivers are not removed or altered.**
 
 Installation requires **administrator approval and a Mac restart**. macOS may warn about or block the unsigned package. Review [Apple’s official safe-open guidance](https://support.apple.com/en-us/102445) before deciding whether to trust it. Do not disable macOS security protections. Managed Macs may restrict installation.
 
@@ -42,9 +42,7 @@ If you choose to install it:
 
 ## Audio sent to other apps
 
-Capsule Mic carries the **processed microphone**. Backing tracks, Replay and headphone playback stay separate. A test loop stays private unless sharing is enabled.
-
-An optional Raw recording captures the original mic, including when the processed microphone is muted. Keep that distinction in mind when recording.
+Capsule Mic carries the **processed microphone**. Replay and headphone playback stay separate. This Basic-feature beta records only the processed microphone, including its mute state.
 
 Closing Capsule Beta’s window leaves it available in the menu bar. Quitting ends the live feed.
 
@@ -60,6 +58,6 @@ Closing Capsule Beta’s window leaves it available in the menu bar. Quitting en
 
 To stop virtual routing, choose **Off** in Beta and your physical microphone in the receiving app. If you changed the Mac’s default input, restore it separately.
 
-Removing Capsule Beta.app does not remove the system-wide driver. Leave Capsule Mic installed if Pro or another app still needs it. If you choose to remove it, switch routing off, quit Capsule and other audio apps, move only **/Library/Audio/Plug-Ins/HAL/CapsuleMic.driver** to the Trash with administrator approval, and restart the Mac. Do not remove other audio drivers or the shared preset and recording folders.
+Removing Capsule Beta.app does not remove the system-wide driver. Leave Capsule Mic installed if Studio or another app still needs it. If you choose to remove it, switch routing off, quit Capsule and other audio apps, move only **/Library/Audio/Plug-Ins/HAL/CapsuleMic.driver** to the Trash with administrator approval, and restart the Mac. Do not remove other audio drivers or the shared preset and recording folders.
 
 [Back to Capsule Beta](../README.md) · [User guide](USER_GUIDE.md) · [Release details](RELEASES.md)

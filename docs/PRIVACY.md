@@ -1,6 +1,8 @@
-# Capsule Beta: data and privacy
+# Capsule Beta privacy
 
-Applies to Capsule Beta 2.4.0 beta 2. Updated December 20, 2026.
+CAPSULE BETA: DATA AND PRIVACY
+
+Applies to Capsule Beta 2.5.0 beta 1. Updated December 20, 2026.
 
 Microphone audio and recordings
 Capsule processes microphone audio on your Mac. Microphone permission is
@@ -10,8 +12,9 @@ Capsule does not upload microphone audio or recordings to its creator.
 
 Routing to another app is your choice. A configured virtual microphone
 passes processed audio to software that selects that device. That software
-may transmit it under its own settings and privacy policy. An optional Raw
-recording captures the original mic even when the processed feed is muted.
+may transmit it under its own settings and privacy policy. This beta records
+only the processed microphone, including its mute state. Older recordings
+from other editions remain accessible and are not removed.
 
 Local settings
 Audio preferences, microphone profiles, custom presets, recording metadata
@@ -22,16 +25,10 @@ Capsule folders with other editions; back these up before testing. Removing
 the application does not automatically remove those files or an installed
 virtual microphone.
 
-Optional online features
-Choosing Search Lyrics or submitting the song-search field sends the text
-in that field to LRCLIB at https://lrclib.net/api/search. The field may start
-with an imported track's filename; review it before searching. LRCLIB also
-receives normal network information, including your IP address. No audio
-file is sent by this search. You can skip it or import a local lyrics file.
-
-Open in Spotify opens the chosen link or search in an external application
-or browser. Spotify and your browser handle that request under their own
-policies. Capsule does not download or record Spotify streams.
+Online features
+The Instrumental, lyrics-search and backing-track tools are not available
+in this Basic-feature beta. Opening external documentation or feedback
+links uses your browser and the destination service's privacy policy.
 
 This beta has no Capsule account, payments, donation links, automatic usage
 analytics or automatic crash-report upload to its creator. The operating

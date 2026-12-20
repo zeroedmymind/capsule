@@ -12,7 +12,7 @@ This is a pre-release application, not a stable release. It may contain bugs. Ba
 
 Original application source is private and has no open-source license grant. This repository contains product documentation, release notes and downloads, not source code. [Ownership notice](../OWNERSHIP.txt).
 
-The beta does not require a later purchase. Any future paid edition would have separate terms; pricing and purchasing have not been announced.
+The beta does not require a later purchase. Any future paid edition would have separate terms; the announced Studio price is $19 introductory / $29 regular, one-time, with no subscription. Purchasing is not open yet.
 
 ## Third-party components
 

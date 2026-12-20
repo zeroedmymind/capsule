@@ -3,13 +3,13 @@ CAPSULE: OWNERSHIP AND LICENSING
 Copyright © 2026 renneverie. All rights reserved in original contributions,
 except for the use permission explicitly granted with an official release.
 
-Capsule Beta, Capsule Free and Capsule Pro are editions of Capsule. An
+Capsule Beta, Capsule Basic and Capsule Studio are editions of Capsule. An
 edition name does not grant an open-source license to original code or
 artwork. Application source is maintained privately.
 
 Official Capsule Beta downloads include BETA_LICENSE.txt, which permits
 free use of the beta. That permission does not create commercial terms
-for future Free or Pro releases, purchases or subscriptions.
+for future Basic or Studio releases or purchases.
 
 Third-party software and data retain their respective copyrights, notices,
 and license terms. Nothing in this notice restricts rights granted by those
