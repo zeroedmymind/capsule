@@ -6,7 +6,7 @@ Capsule processes live microphone audio on Apple silicon Macs. It supports 24-bi
 
 ## Quick start
 
-**Help → Capsule Guide** opens a brief **Welcome to Capsule** introduction, followed by five setup steps. Choose **Get started** to begin or **Skip guide** to explore on your own. The same guide appears on first launch; completing or skipping it prevents it from reopening automatically. The guide adapts to calls, voice recording or playing an instrument. Closing the guide returns to the previous tab.
+**Help → Capsule Guide** opens a brief **Welcome to Capsule** introduction, followed by five setup steps. Choose **Get started** to begin or **Not now** to explore on your own. The same guide appears on first launch; completing or skipping it prevents it from reopening automatically. The guide adapts to calls, voice recording or playing an instrument. Closing the guide returns to the previous tab.
 
 **More → Room Calibration** is optional. It measures five seconds of room noise and ten seconds of speech. Applying the result creates a profile. The guide also offers this tool at the level check.
 
