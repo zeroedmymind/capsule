@@ -8,11 +8,11 @@ A macOS app for microphone processing, recording, and instrument practice.
 
 ## Features
 
-- **Smart.** Smart brings noise reduction and gentle leveling into one control. Capsule Studio gives you more room to adjust.
+- **Smart.** Noise reduction and gentle leveling in one control. Capsule Studio has separate noise, echo, tone, and volume controls.
 - **Filters and profiles.** Reorder eight filters, save microphone profiles, and compare two sounds with level-matched listening.
 - **Calls and games.** An optional virtual microphone carries the processed sound into compatible calling apps and games.
 - **Recording.** Record clean and original tracks, review waveforms, trim a clip, and export a separate WAV.
-- **Instrumental.** Instrumental starts dry, with a tuner, Space controls, and backing-track practice.
+- **Instrumental.** Dry input, a tuner, reverb, and backing-track practice.
 
 ## Editions
 

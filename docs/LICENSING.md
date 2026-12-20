@@ -4,7 +4,7 @@ Capsule Free and Capsule Pro are editions of Capsule by **renneverie.**
 
 ## Original Capsule work
 
-The application source is private. No open-source license has been granted for Capsule’s original contributions. This public repository contains product materials, documentation, and release information—not application source.
+The application source is private. No open-source license has been granted for Capsule’s original contributions. This public repository contains product materials, documentation, and release information. It does not contain application source.
 
 The current [ownership notice](../OWNERSHIP.txt) records this status. It is **not a completed end-user agreement**. Final distribution and commercial terms will accompany an approved public release; the Free and Pro names do not, by themselves, grant additional rights.
 

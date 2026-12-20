@@ -17,7 +17,7 @@ Your call app’s output stays on headphones or speakers. For the first listenin
 
 These last two checks matter: an installed device or a moving meter inside Capsule does not establish that the receiving app is using it.
 
-## What is—and isn’t—sent
+## Audio sent to other apps
 
 The virtual microphone carries the **processed microphone**. Backing tracks, Replay, and headphone playback stay separate. A test loop stays private unless sharing is enabled.
 
