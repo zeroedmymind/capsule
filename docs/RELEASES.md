@@ -67,7 +67,7 @@ The beta uses **ad-hoc signatures, no Developer ID, and no notarization**. macOS
 
 - **Automated checks:** the beta 2 build, Rust DSP tests, Swift regression checks, Capsule Mic routing checks, native Settings rendering, complete notices and ZIP extraction checks passed. Payment/support controls are absent from the Beta executable.
 - **Default Gatekeeper assessment:** rejected, as expected for this ad-hoc build without Developer ID or notarization. Deep signature-integrity checks passed; they do not establish developer trust.
-- **Existing-Mac installation:** the public beta 2 ZIP downloaded anonymously, matched its checksum and was copied to Applications with download quarantine. macOS blocked first launch pending the user’s per-app approval. Live audio testing has not started.
+- **Existing-Mac installation:** the public beta 2 ZIP matched its checksum and opened after the user approved it in macOS and granted microphone access. Physical input and Capsule Mic’s send were active. The processed level meter responded, went silent during mute and resumed after unmute. No recording was saved. This does not verify audio in a receiving app.
 - **Clean-Mac installation:** not verified. The creator’s Mac already has an earlier Capsule Mic driver and Capsule Pro, so it is not a clean-install test environment.
 - **Real call-app routing:** not verified for this build. Driver detection or a local audio meter is not an end-to-end test.
 
