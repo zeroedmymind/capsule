@@ -1,12 +1,12 @@
 # Capsule Beta user guide
 
-> This guide describes the **v2.4.0-beta.1** prerelease, displayed in the app as **2.4.0 beta 1** (build **13**). See [release and download details](RELEASES.md). Clean-Mac installation and real call-app routing tests are still pending. Default Gatekeeper assessment rejects this ad-hoc build.
+> This guide is for **v2.4.0-beta.2**, displayed as **2.4.0 beta 2** (build **14**). See [release details and verification status](RELEASES.md).
 
 Capsule Beta processes live microphone audio on Apple silicon Macs running macOS 26 or later. It supports 24-bit audio at 48 kHz.
 
 ## Install the beta app
 
-Download **Capsule-Beta-2.4.0-beta.1-macOS-arm64.zip** and **SHA256SUMS.txt** from the [v2.4.0-beta.1 prerelease](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.1). See [download verification](RELEASES.md#check-the-download). Extract the ZIP, move **Capsule Beta.app** to Applications, and keep it separate from any existing Capsule app. Do not replace Capsule Pro or an older Capsule.app.
+Download **Capsule-Beta-2.4.0-beta.2-macOS-arm64.zip** and **SHA256SUMS.txt** from the [v2.4.0-beta.2 prerelease](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.2). See [download verification](RELEASES.md#check-the-download). Extract the ZIP, move **Capsule Beta.app** to Applications, and keep it separate from any existing Capsule app. Do not replace Capsule Pro or an older Capsule.app.
 
 The app uses **ad-hoc signatures**. It has **no Developer ID and no notarization**. macOS warns about unverified software and may block it. Read [Apple’s official safe-open guidance](https://support.apple.com/en-us/102445) before choosing whether to trust this early beta. It is not guaranteed to run on every Mac; managed Macs may restrict it. Do not disable macOS security protections to use it.
 
@@ -102,15 +102,15 @@ Opening Capsule at login and granting microphone access are separate choices. Li
 
 ## Calls and games
 
-1. In Capsule Beta, open the microphone menu and select the physical microphone.
-2. Expand **Virtual mic & routing**. **Automatic** prefers **Capsule Mic** when both of its devices are available. Compatible BlackHole devices are fallbacks. **Off** keeps audio local. An explicit choice is remembered.
-3. If you choose to install experimental Capsule Mic, first read the [optional driver installation details](ROUTING.md#optional-capsule-mic-installation). The bundled installer is unsigned and not notarized, requires administrator approval and a restart, and never runs automatically. You can skip it and keep routing **Off**.
-4. In the calling app, choose the input named next to **Sending to**. Leave the output on headphones or speakers. Capsule Beta can stay in the menu bar. Quitting ends the feed. The Mac’s default input remains unchanged unless explicitly set.
-5. During your own test, check the input meter in the calling app while speaking and while muting Capsule Beta. The processed feed should be silent when muted. If the sound is overprocessed, check whether the call app applies extra gain or noise reduction. These are test steps, not confirmation that real call-app routing has been validated for this beta.
+1. In Capsule Beta, open the microphone menu and select your **physical microphone**.
+2. Expand **Virtual mic & routing**. **Automatic** routes only to **Capsule Mic** when the Capsule Mic input and Capsule Send device are both available. If either is unavailable, Automatic does not select another device. **Off** keeps audio local. Your routing choice is remembered.
+3. If Capsule Mic is missing, choose **Install Capsule Mic…** in the app. The bundled experimental installer is optional, unsigned and not notarized, and never runs automatically. Read the [installation details](ROUTING.md#optional-capsule-mic-installation) before approving macOS Installer as an administrator and restarting the Mac. You can cancel and keep routing Off. Other installed audio drivers are not removed or altered.
+4. In the calling app, choose **Capsule Mic** as the input and leave the output on headphones or speakers. Capsule Beta can stay in the menu bar; quitting ends the feed. The installer does not change the Mac’s default input. Setting that default is a separate, explicit user action and is not required for selecting Capsule Mic in a call app.
+5. During your own test, check the calling app’s input meter while speaking and while muting Capsule Beta. The processed feed should be silent when muted. If the sound is overprocessed, check whether the call app applies extra gain or noise reduction.
 
-Recording, playback and instrument practice work without any virtual mic. An optional Raw track captures the original mic, even when the filtered mic is muted. The virtual mic carries the filtered mic only. Backing tracks, Replay and headphone playback stay separate. A test loop is private unless sharing is enabled.
+Recording, playback and instrument practice work without Capsule Mic. An optional Raw track captures the original mic, even when the filtered mic is muted. The virtual mic carries the filtered mic only. Backing tracks, Replay and headphone playback stay separate. A test loop is private unless sharing is enabled.
 
-To switch back to an existing compatible BlackHole device, choose it explicitly in Capsule Beta and as the input in the call app. See [driver removal](ROUTING.md#switch-back-or-remove-capsule-mic) before removing Capsule Mic, especially if another edition uses it.
+To stop routing, choose **Off** in Capsule Beta and your physical microphone in the call app. See [driver removal](ROUTING.md#stop-routing-or-remove-capsule-mic) before removing Capsule Mic, especially if another edition uses it. Clean-Mac installation and real call-app tests remain unverified for beta 2.
 
 ## Features
 

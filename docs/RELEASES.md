@@ -1,21 +1,21 @@
 # Capsule Beta releases
 
-## v2.4.0-beta.1
+## v2.4.0-beta.2
 
-Early public prerelease. Free to download and test; not a stable release.
+Early beta; free to test, not a stable release.
 
 There is one public build, **Capsule Beta**, free to test with no payment or activation, no automatic expiry, and no donation or coffee controls. Application source remains private.
 
-In-app version: **2.4.0 beta 1**. Bundle version: **13**. The release tag remains **v2.4.0-beta.1**.
+In-app version: **2.4.0 beta 2**. Bundle version: **14**. Release tag: **v2.4.0-beta.2**.
 
 ### Downloads
 
-[Capsule Beta v2.4.0-beta.1 release](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.1)
+[Capsule Beta v2.4.0-beta.2 release](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.2)
 
 | Asset | Contents |
 | --- | --- |
-| [Capsule-Beta-2.4.0-beta.1-macOS-arm64.zip](https://github.com/zeroedmymind/capsule/releases/download/v2.4.0-beta.1/Capsule-Beta-2.4.0-beta.1-macOS-arm64.zip) | The sole app ZIP, containing Capsule Beta.app and its bundled optional Capsule Mic installer. |
-| [SHA256SUMS.txt](https://github.com/zeroedmymind/capsule/releases/download/v2.4.0-beta.1/SHA256SUMS.txt) | SHA-256 checksum for the ZIP. |
+| [Capsule-Beta-2.4.0-beta.2-macOS-arm64.zip](https://github.com/zeroedmymind/capsule/releases/download/v2.4.0-beta.2/Capsule-Beta-2.4.0-beta.2-macOS-arm64.zip) | The sole app ZIP, containing Capsule Beta.app and its bundled optional Capsule Mic installer. |
+| [SHA256SUMS.txt](https://github.com/zeroedmymind/capsule/releases/download/v2.4.0-beta.2/SHA256SUMS.txt) | SHA-256 checksum for the ZIP. |
 
 CapsuleMic.pkg is bundled in the app, not a separate download asset.
 
@@ -29,6 +29,13 @@ CapsuleMic.pkg is bundled in the app, not a separate download asset.
 ### Included tools
 
 Smart voice cleanup, Capsule Studio controls, eight reorderable filters, microphone profiles, A/B comparison, recording and WAV clip export, and Instrumental mode with a tuner, reverb, and backing tracks. See the [user guide](USER_GUIDE.md) for instructions.
+
+### Routing in beta 2
+
+- **Automatic** routes only to **Capsule Mic** when the Capsule Mic input and Capsule Send device are both available. If either is unavailable, it does not select another device.
+- **Off** keeps audio local. If Capsule Mic is missing, choose **Install Capsule Mic…** in the app, then approve macOS Installer and restart only if you want to install it.
+- Keep your **physical microphone** selected in Capsule and select **Capsule Mic** in the receiving app. Changing the Mac’s default input remains a separate, explicit choice, not an installer effect.
+- Other installed audio drivers are not removed or altered.
 
 ### Check the download
 
@@ -56,12 +63,12 @@ Presets in **~/Library/Application Support/Capsule/** and recordings in **~/Musi
 
 ### Checks and limitations
 
-The app has **ad-hoc signatures, no Developer ID, and no notarization**. macOS warns about unverified software and may block it. Review [Apple’s official safe-open guidance](https://support.apple.com/en-us/102445) before deciding whether to trust this early unnotarized build. There is no guarantee that all Macs or managed Macs can open it or install the driver.
+The beta uses **ad-hoc signatures, no Developer ID, and no notarization**. macOS warns about unverified software and may block it. Review [Apple’s official safe-open guidance](https://support.apple.com/en-us/102445) before deciding whether to trust this early unnotarized build. There is no guarantee that all Macs or managed Macs can open it or install the driver.
 
-- **Automated checks:** the build, Rust DSP tests, Swift regression checks, native Settings rendering, complete notices and ZIP extraction checks passed. Payment/support controls are absent from the Beta executable.
-- **Clean-Mac installation:** not tested; still pending.
-- **Real call-app routing:** not tested; still pending. Driver detection or a local audio meter is not a substitute.
-- **Default Gatekeeper assessment:** rejected, as expected for this ad-hoc build without Developer ID/notarization. Signature-integrity checks passed, but do not establish developer trust.
+- **Automated checks:** the beta 2 build, Rust DSP tests, Swift regression checks, Capsule Mic routing checks, native Settings rendering, complete notices and ZIP extraction checks passed. Payment/support controls are absent from the Beta executable.
+- **Default Gatekeeper assessment:** rejected, as expected for this ad-hoc build without Developer ID or notarization. Deep signature-integrity checks passed; they do not establish developer trust.
+- **Clean-Mac installation:** not verified. The creator’s Mac already has an earlier Capsule Mic driver and Capsule Pro, so it is not a clean-install test environment.
+- **Real call-app routing:** not verified for this build. Driver detection or a local audio meter is not an end-to-end test.
 
 Do not disable macOS security protections to use this beta. Test locally before depending on it for a call or recording session.
 
@@ -74,3 +81,7 @@ Do not disable macOS security protections to use this beta. Test locally before 
 Use [Issues](https://github.com/zeroedmymind/capsule/issues) for reproducible problems or focused suggestions. Include the Capsule Beta version, Mac model/chip, macOS version, and steps to reproduce. For routing issues, include the microphone, selected route, receiving app and version, and whether you restarted after installing Capsule Mic. Remove personal information from screenshots and logs; do not post private recordings or credentials.
 
 [Back to Capsule Beta](../README.md)
+
+## Earlier releases
+
+[v2.4.0-beta.1](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.1) remains available as the original prerelease. Use beta 2 for the current Capsule Mic routing.
