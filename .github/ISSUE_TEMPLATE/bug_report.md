@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in Capsule is not working as expected.
+about: Something in Capsule Beta is not working as expected.
 title: ""
 labels: ""
 assignees: ""
@@ -18,11 +18,28 @@ assignees: ""
 
 ### Setup
 
-- Edition: Capsule Free / Capsule Pro
-- App version:
+- App: Capsule Beta
+- Version shown in the app (expected: 2.4.0 beta 1):
+- Bundle version, if known (expected: 13):
+- Mac model / Apple silicon chip:
 - macOS version:
-- Microphone and receiving app, if relevant:
+- Other Capsule editions installed, and whether they were quit before testing:
+
+### Opening or installation issue, if relevant
+
+- App or optional experimental Capsule Mic installer:
+- Exact macOS warning or error:
+- Is this a managed Mac, if known?
+- Did you restart after installing Capsule Mic?
+
+### Audio or routing issue, if relevant
+
+- Physical microphone:
+- Selected virtual-mic route (Off / Automatic / device name):
+- Receiving app, version, and selected input:
+- Does its input meter move while speaking and stop when Capsule Beta is muted?
+- Does local recording work?
 
 ### Screenshot or additional context
 
-Remove personal information from screenshots and logs. Do not post private recordings, credentials, or payment details.
+Remove personal information from screenshots and logs. Do not post private recordings or credentials.

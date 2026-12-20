@@ -1,19 +1,19 @@
 # Ownership & licensing
 
-Capsule Free and Capsule Pro are editions of Capsule by **renneverie.**
+Capsule is developed by **renneverie.** The public beta is named **Capsule Beta**.
 
-## Original Capsule work
+## Beta use
 
-The application source is private. No open-source license has been granted for Capsule’s original contributions. This public repository contains product materials, documentation, and release information. It does not contain application source.
+You can download and use official Capsule Beta builds free of charge. There is no payment, subscription, donation button or activation key. The [beta use permission](BETA_LICENSE.md) accompanies the download and is available offline under Settings → Ownership & licensing.
 
-The current [ownership notice](../OWNERSHIP.txt) records this status. It is **not a completed end-user agreement**. Final distribution and commercial terms will accompany an approved public release; the Free and Pro names do not, by themselves, grant additional rights.
+This is a pre-release application, not a stable release. It may contain bugs. Back up important recordings before testing. The [data and privacy notice](PRIVACY.md) explains local storage and optional online features.
+
+## Source and future editions
+
+Original application source is private and has no open-source license grant. This repository contains product documentation, release notes and downloads, not source code. [Ownership notice](../OWNERSHIP.txt).
+
+The beta does not require a later purchase. Any future paid edition would have separate terms; pricing and purchasing have not been announced.
 
 ## Third-party components
 
-Third-party code and data retain their original copyrights and licenses. Their [complete preserved license texts](THIRD_PARTY_LICENSES.txt) are provided here and are available offline in both app editions under **Settings → Third-party licenses**. Capsule’s ownership notice does not replace those terms.
-
-## Optional support
-
-The planned **Buy me a coffee** button is an optional way to support Capsule Free, not a purchase or Pro entitlement. It will appear only in Settings once a support destination is ready. Capsule Pro contains no donation controls.
-
-[Back to Capsule](../README.md)
+Third-party code and data retain their own copyrights and licenses. The [complete preserved notices](THIRD_PARTY_LICENSES.txt) are available here and offline under Settings → Third-party licenses. Capsule's terms do not restrict rights granted by those licenses.

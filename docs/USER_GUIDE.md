@@ -1,8 +1,27 @@
-# Capsule user guide
+# Capsule Beta user guide
 
-> This guide describes the current development build. A public installer is not available yet; see [release status](RELEASES.md).
+> This guide describes the **v2.4.0-beta.1** prerelease, displayed in the app as **2.4.0 beta 1** (build **13**). See [release and download details](RELEASES.md). Clean-Mac installation and real call-app routing tests are still pending. Default Gatekeeper assessment rejects this ad-hoc build.
 
-Capsule processes live microphone audio on Apple silicon Macs. It supports 24-bit audio at 48 kHz.
+Capsule Beta processes live microphone audio on Apple silicon Macs running macOS 26 or later. It supports 24-bit audio at 48 kHz.
+
+## Install the beta app
+
+Download **Capsule-Beta-2.4.0-beta.1-macOS-arm64.zip** and **SHA256SUMS.txt** from the [v2.4.0-beta.1 prerelease](https://github.com/zeroedmymind/capsule/releases/tag/v2.4.0-beta.1). See [download verification](RELEASES.md#check-the-download). Extract the ZIP, move **Capsule Beta.app** to Applications, and keep it separate from any existing Capsule app. Do not replace Capsule Pro or an older Capsule.app.
+
+The app uses **ad-hoc signatures**. It has **no Developer ID and no notarization**. macOS warns about unverified software and may block it. Read [Apple’s official safe-open guidance](https://support.apple.com/en-us/102445) before choosing whether to trust this early beta. It is not guaranteed to run on every Mac; managed Macs may restrict it. Do not disable macOS security protections to use it.
+
+Opening the app does not install Capsule Mic. You can use local processing, recording, playback, and instrument practice without installing a virtual microphone.
+
+## Other editions and shared folders
+
+**Quit all other Capsule editions, including Capsule Pro, before opening Beta.** Beta does not have isolated preset and recording folders:
+
+- Presets: **~/Library/Application Support/Capsule/**, including **custom_presets.json**.
+- Recordings: **~/Music/Capsule Recordings/**.
+
+Back up both folders before testing. Changing saved presets or renaming or deleting recordings in Beta can affect what other editions see. Keep existing app bundles and login entries unchanged. Do not delete these shared folders when removing Beta.
+
+The optional **experimental Capsule Mic** driver is also shared system-wide. Installing, reinstalling, or removing it can affect other Capsule editions and audio apps. Leave an existing driver in place if you rely on it for Pro; see [routing limitations](ROUTING.md#optional-capsule-mic-installation).
 
 ## Quick start
 
@@ -29,7 +48,7 @@ Each microphone remembers its last mode and separate settings for Smart, Capsule
 
 The microphone menu’s **Mic profile** control loads a saved sound. **Reset** returns the current mode to its defaults on this microphone. Editing a profile’s sound leaves the saved preset intact. An automatic app profile switch alone leaves the last manual settings intact.
 
-**Edit → Undo** (⌘Z) and **Redo** (⇧⌘Z) cover sound changes, including profile selection and mode resets. A slider drag counts as one change. Each side of a comparison has its own history. Finishing a comparison keeps the chosen sound as one change. History clears when switching microphones or quitting Capsule.
+**Edit → Undo** (⌘Z) and **Redo** (⇧⌘Z) cover sound changes, including profile selection and mode resets. A slider drag counts as one change. Each side of a comparison has its own history. Finishing a comparison keeps the chosen sound as one change. History clears when switching microphones or quitting Capsule Beta.
 
 ## Audio diagnostics
 
@@ -46,6 +65,12 @@ In a narrow window, **Instrumental** puts Backing Track below the tuner. **Filte
 **Voice → Instrumental → Tuner** measures pitch before filters. The mic stays live. Choose **Custom** in the tuning menu. The arrow beside each string opens a grid of notes, with one row per octave. Capsule saves the six target notes automatically.
 
 Selecting a note on the string bar locks the tuner to that string. **Auto** follows the nearest target. The needle moves left for a flat note and right for a sharp note. The reference pitch defaults to A at 440 Hz.
+
+## Lyrics and Spotify
+
+In **Instrumental → Backing Track**, choosing **Search Lyrics** or pressing Return in the song field submits the song-title/artist query to **LRCLIB**. The field may start with a local track filename. Review or replace it before submitting; skip the search if you do not want to send it. **Import Lyrics…** lets you use a local LRC or text file instead.
+
+**Open in Spotify** opens Spotify externally using the song field’s text or link. Spotify plays outside Capsule Beta and is not recorded as a backing track. Only local audio can be recorded as a backing track. These external features are optional; see [Privacy](PRIVACY.md).
 
 ## Compare two sounds
 
@@ -67,23 +92,25 @@ For a private check, hold **⌃⌥B** (Control–Option–B) during **Listen** o
 
 New installations start with an empty list. An update removes unchanged example rules and keeps customized rules. Existing assignments to the retired noise and podcast profiles now use Smart and Capsule Studio, respectively.
 
-## Open Capsule at login
+## Open at login
 
-**Settings → General → Open Capsule at login** registers the running app with macOS for the current account. The switch checks the current macOS status each time Settings opens and when Capsule becomes active. If macOS needs approval, **Login Items…** opens the relevant System Settings pane. An older entry named Capsule can block a new registration. If the switch turns off and **Open at Login** already lists Capsule, remove only that entry using the minus button. Then turn on the switch in the current copy of Capsule. A single Capsule entry should appear in **Open at Login**.
+**Settings → General → Open Capsule Beta at login** registers the running app with macOS for the current account. The switch checks the current macOS status each time Settings opens and when Capsule becomes active. If macOS needs approval, **Login Items…** opens the relevant System Settings pane.
+
+Capsule Beta has a separate app identifier. For beta testing, prefer opening it manually and leave an existing Pro login entry unchanged. If another Capsule edition opens at login, quit it before opening Beta. Report registration problems rather than changing another edition’s setup.
 
 Opening Capsule at login and granting microphone access are separate choices. Live audio starts once macOS grants microphone access.
 
 ## Calls and games
 
-1. In Capsule, open the microphone menu and select the physical microphone.
+1. In Capsule Beta, open the microphone menu and select the physical microphone.
 2. Expand **Virtual mic & routing**. **Automatic** prefers **Capsule Mic** when both of its devices are available. Compatible BlackHole devices are fallbacks. **Off** keeps audio local. An explicit choice is remembered.
-3. Capsule Mic installation is optional and requires administrator approval and a restart. No public installer is available yet. Follow the installation instructions attached to an approved release when one is published; see [Calls & routing](ROUTING.md).
-4. In the calling app, choose the input named next to **Sending to**. Leave the output on headphones or speakers. Capsule can stay in the menu bar. Quitting ends the feed. The Mac’s default input remains unchanged unless explicitly set.
-5. A moving input meter in the calling app confirms it receives audio. Capsule’s mute should silence that meter. If the sound is overprocessed, check whether the call app applies extra gain or noise reduction.
+3. If you choose to install experimental Capsule Mic, first read the [optional driver installation details](ROUTING.md#optional-capsule-mic-installation). The bundled installer is unsigned and not notarized, requires administrator approval and a restart, and never runs automatically. You can skip it and keep routing **Off**.
+4. In the calling app, choose the input named next to **Sending to**. Leave the output on headphones or speakers. Capsule Beta can stay in the menu bar. Quitting ends the feed. The Mac’s default input remains unchanged unless explicitly set.
+5. During your own test, check the input meter in the calling app while speaking and while muting Capsule Beta. The processed feed should be silent when muted. If the sound is overprocessed, check whether the call app applies extra gain or noise reduction. These are test steps, not confirmation that real call-app routing has been validated for this beta.
 
 Recording, playback and instrument practice work without any virtual mic. An optional Raw track captures the original mic, even when the filtered mic is muted. The virtual mic carries the filtered mic only. Backing tracks, Replay and headphone playback stay separate. A test loop is private unless sharing is enabled.
 
-To switch back, choose BlackHole explicitly in Capsule and as the input in the call app. For removal, switch off Capsule Mic, quit audio apps, move only **/Library/Audio/Plug-Ins/HAL/CapsuleMic.driver** to the Trash with administrator approval and restart the Mac.
+To switch back to an existing compatible BlackHole device, choose it explicitly in Capsule Beta and as the input in the call app. See [driver removal](ROUTING.md#switch-back-or-remove-capsule-mic) before removing Capsule Mic, especially if another edition uses it.
 
 ## Features
 
@@ -92,10 +119,12 @@ To switch back, choose BlackHole explicitly in Capsule and as the input in the c
 - Recordings go to **~/Music/Capsule Recordings/**. Practice sessions can also include a backing track and mix.
 - Shortcuts work in the background. ⌃⌥M toggles mute, ⌃⌥C mutes while held, ⌃⌥L monitors the mic, ⌃⌥P cycles profiles and ⌃⌥B previews the original mic while held.
 
-## About and support
+## About and feedback
 
-Settings identifies your edition (**Capsule Free** or **Capsule Pro**) with the credit **© 2026 renneverie.** Ownership and complete third-party license texts are available there offline. The macOS app menu also includes About.
+Settings identifies the build as **Capsule Beta**, with the credit **© 2026 renneverie.** Ownership and complete third-party license texts are available there offline. The macOS app menu also includes About.
 
-Capsule Free may show a coffee link in Settings when the creator has configured one. It opens only when you choose it; there are no launch popups or timed reminders. Capsule Pro has no donation controls. There is no in-app purchasing or activation in this development build.
+Capsule Beta is free to test, with no payment or activation, no automatic expiry, and no donation or coffee controls. Use [Issues](https://github.com/zeroedmymind/capsule/issues) to report a problem, with the beta version, Mac model, macOS version, and steps to reproduce.
 
-[Back to Capsule](../README.md) · [Calls & routing](ROUTING.md)
+[Beta license](BETA_LICENSE.md) · [Privacy](PRIVACY.md) · [Third-party licenses](THIRD_PARTY_LICENSES.txt)
+
+[Back to Capsule Beta](../README.md) · [Calls & routing](ROUTING.md)
