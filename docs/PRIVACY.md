@@ -2,7 +2,7 @@
 
 CAPSULE BETA: DATA AND PRIVACY
 
-Applies to Capsule Beta 2.5.0 beta 1. Updated December 20, 2026.
+Applies to Capsule Beta 2.5.0 beta 1 and beta 2. Updated December 23, 2026.
 
 Microphone audio and recordings
 Capsule processes microphone audio on your Mac. Microphone permission is

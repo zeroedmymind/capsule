@@ -4,7 +4,7 @@ Capsule processes your microphone on your Mac. This beta includes Basic’s Smar
 
 ## Install the beta app
 
-1. Download the ZIP from the [current release](https://github.com/zeroedmymind/capsule/releases/tag/v2.5.0-beta.1). It requires Apple silicon and macOS 26 or later.
+1. Download the ZIP from the [current release](https://github.com/zeroedmymind/capsule/releases/tag/v2.5.0-beta.2). It requires Apple silicon and macOS 26 or later.
 2. Compare its SHA-256 checksum with the release’s `SHA256SUMS.txt` if you want to check the download.
 3. Quit other Capsule editions, extract the ZIP and copy **Capsule Beta.app** to Applications.
 4. Open it and grant microphone access if you choose to use live audio.
@@ -30,6 +30,8 @@ Setting the Mac’s default microphone is a separate choice in routing settings.
 ## Listen, Replay and mute
 
 **Listen** monitors the processed microphone through your selected output. **Replay** repeats your last phrase during a pause. Use headphones and start at a low volume. Mute silences the processed feed, including new processed recordings.
+
+The menu bar capsule fills with your microphone level. A sealed red capsule means muted, and a yellow exclamation indicates an audio error. Click the capsule for quick controls.
 
 The keyboard shortcuts are listed in Settings. Shift-drag makes slider adjustments finer. Double-click resets a supported control to its default.
 

@@ -2,7 +2,7 @@
 
 Capsule Beta uses **Capsule Mic** to send processed microphone audio to calls and games. Local processing, recording, and playback do not require the driver.
 
-> For **v2.5.0-beta.1**, displayed as **2.5.0 beta 1** (build **15**). Clean-Mac installation and real call-app tests remain unverified; see [release verification status](RELEASES.md#checks-and-limitations).
+> For **v2.5.0-beta.2**, displayed as **2.5.0 beta 2** (build **23**). Clean-Mac installation and real call-app tests remain unverified; see [release verification status](RELEASES.md#installation-notes).
 
 Quit other Capsule editions before using Beta. Presets and recordings use [shared local folders](USER_GUIDE.md#other-editions-and-shared-folders); Capsule Mic is also shared system-wide.
 
