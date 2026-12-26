@@ -1,5 +1,23 @@
 # Capsule Beta releases
 
+## 2.5.0 beta 3
+
+**Build 24 · Apple silicon · macOS 26 or later**
+
+[Download DMG](https://github.com/zeroedmymind/capsule/releases/download/v2.5.0-beta.3/Capsule-Beta-2.5.0-beta.3-build.24-macOS-arm64.dmg) · [Download ZIP](https://github.com/zeroedmymind/capsule/releases/download/v2.5.0-beta.3/Capsule-Beta-2.5.0-beta.3-macOS-arm64.zip) · [Checksums](https://github.com/zeroedmymind/capsule/releases/download/v2.5.0-beta.3/SHA256SUMS.txt)
+
+- Change microphones, listening outputs and profiles from the menu bar.
+- Open Profiles and tools for calibration, the guide and saved sounds.
+- Quieter speech is treated more gently during automatic cleanup.
+- Studio tool previews explain the selected control without interrupting the microphone.
+- Install with a drag-to-Applications disk image. Check for later updates inside Capsule, with optional automatic checks and downloads.
+
+Still free, with Basic’s tools and no payments, donation prompts or activation.
+
+Quit other Capsule editions before testing and back up important recordings. If Capsule Mic already works, do not reinstall its driver for this update. Earlier betas need one manual update to get the new updater.
+
+The app is ad-hoc signed, not Developer ID signed or notarized. macOS may warn about or block it. Follow the [installation guide](USER_GUIDE.md); do not disable system security protections. Clean-Mac installation and receiving-call-app audio remain unverified.
+
 ## 2.5.0 beta 2
 
 **Build 23 · Apple silicon · macOS 26 or later**

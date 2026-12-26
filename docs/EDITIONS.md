@@ -10,6 +10,7 @@
 | Processed WAV recording and ordinary export | Included | Included |
 | Time limits and watermarks | None | None |
 | Manual filters, EQ, dynamics and room treatment | Automatic Smart settings only | Individual controls and filter ordering |
+| Short sharp-click control | Automatic cleanup only | Optional Click guard |
 | Named custom profiles and automatic per-app switching | No | Included |
 | Level-matched A/B and noise-filter comparison | No | Included |
 | Separate raw track, M4A capture and clip trimming | No | Included |
@@ -24,6 +25,10 @@ Studio’s standalone app adds three controls to Smart:
 - **Hold sound:** stops adaptation while your microphone keeps working. Resume continues it.
 
 Everything is processed on your Mac. The adaptive controller does not overwrite your saved preset. The Audio Unit uses static Smart settings rather than the standalone app’s live adaptation. These features still need real-speech listening feedback; no claim of superiority over another product is made.
+
+## Click guard
+
+Studio adds a separate control for short, sharp clicks. It starts off. Use a little at a time: it is not intended to remove every desk thump, and high settings can soften consonants.
 
 ## Available now
 

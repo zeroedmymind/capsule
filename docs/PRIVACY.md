@@ -1,8 +1,6 @@
-# Capsule Beta privacy
+# Capsule Beta: data and privacy
 
-CAPSULE BETA: DATA AND PRIVACY
-
-Applies to Capsule Beta 2.5.0 beta 1 and beta 2. Updated December 23, 2026.
+Applies to Capsule Beta 2.5.0 beta 1 through beta 3. Updated December 26, 2026.
 
 Microphone audio and recordings
 Capsule processes microphone audio on your Mac. Microphone permission is
@@ -29,6 +27,14 @@ Online features
 The Instrumental, lyrics-search and backing-track tools are not available
 in this Basic-feature beta. Opening external documentation or feedback
 links uses your browser and the destination service's privacy policy.
+
+Starting with beta 3, Check for Updates contacts GitHub for a signed update
+feed and, if you choose to install, the new app. GitHub receives the network
+request, including your IP address and the updater's application/version
+user agent. Automatic checks and downloads start off; you can enable them
+in Settings. No microphone audio, recordings, email address, license or
+system-profile telemetry is included. Sparkle verifies the signed feed and
+archive before replacing the same edition. Updates do not reinstall Capsule Mic.
 
 This beta has no Capsule account, payments, donation links, automatic usage
 analytics or automatic crash-report upload to its creator. The operating
