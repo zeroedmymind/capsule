@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Capsule Beta</title>
+        <sparkle:bundleIdentifier>com.capsuleaudio.app.beta</sparkle:bundleIdentifier>
+        <item>
+            <title>2.5.0</title>
+            <pubDate>Sat, 26 Dec 2026 07:46:43 +0700</pubDate>
+            <link>https://github.com/zeroedmymind/capsule</link>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Microphone and listening-output selection in the menu bar, a new Profiles and tools panel, gentler quiet-speech cleanup, and a drag-to-Applications installer.
+
+This beta is free. Automatic update checks and downloads are optional in Settings. Updates wait while you’re recording.
+]]></description>
+            <enclosure url="https://github.com/zeroedmymind/capsule/releases/download/v2.5.0-beta.3/Capsule-Beta-2.5.0-beta.3-macOS-arm64.zip" length="42123256" type="application/octet-stream" sparkle:edSignature="VwaQLsBnxNR9Ubh6ncRspMNrX2RB5Ay4jjOJTAW9jPGpVnme36WXy9q5uUrMvZijSQ272SHEj+lWcQjZDBfBCA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HEJjPIs+VGnFhZzPdoVBPt4nKAJ0mkjg/ZzMd43ZEhWWo7sRNGxqRz2hJdUdfrILSENmXZhLCOuHB1dBb4gdAQ==
+length: 1673
+-->
